@@ -1,0 +1,12 @@
+[project]
+name = "react-webtransport-django-echo"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = [
+  "channels>=4.2,<5",
+  "channels-webtransport==0.0.1",
+  "django>=5.1,<6",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+coverage/
+*.tgz
+.DS_Store
+examples/browser/certs/
+examples/browser/e2e-artifacts/
+examples/browser/.browser-cache/
+examples/browser/.certificate-hash
+examples/browser/.env.local
+*.log

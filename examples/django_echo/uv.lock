@@ -1,0 +1,100 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "asgiref"
+version = "3.12.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e6/26/3b59f2bdae5f640389becb1f673cded775287f5fc4f816309d9ca9a3f93d/asgiref-3.12.1.tar.gz", hash = "sha256:59dcb51c272ad209d59bed5708a64a333083e86017d7fcdd67498eeab7784340", size = 42378, upload-time = "2026-07-14T09:56:18.087Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c0/1b/54f4ad77cd8a584fa70746c47df988e002cf1ee1eba43364d46f87803647/asgiref-3.12.1-py3-none-any.whl", hash = "sha256:fe386d1c2bff7259ea95929266d12a8cf9a8b5a1c2598402967d8792e7a7c094", size = 25478, upload-time = "2026-07-14T09:56:16.926Z" },
+]
+
+[[package]]
+name = "channels"
+version = "4.3.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "asgiref" },
+    { name = "django" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/74/92/b18d4bb54d14986a8b35215a1c9e6a7f9f4d57ca63ac9aee8290ebb4957d/channels-4.3.2.tar.gz", hash = "sha256:f2bb6bfb73ad7fb4705041d07613c7b4e69528f01ef8cb9fb6c21d9295f15667", size = 27023, upload-time = "2025-11-20T15:13:05.102Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/16/34/c32915288b7ef482377b6adc401192f98c6a99b3a145423d3b8aed807898/channels-4.3.2-py3-none-any.whl", hash = "sha256:fef47e9055a603900cf16cef85f050d522d9ac4b3daccf24835bd9580705c176", size = 31313, upload-time = "2025-11-20T15:13:02.357Z" },
+]
+
+[[package]]
+name = "channels-webtransport"
+version = "0.0.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "channels" },
+    { name = "pywebtransport" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c8/a0/4e3361c7b9d09c5d089089e82043413d207703de08ec49a11c9182323579/channels_webtransport-0.0.1.tar.gz", hash = "sha256:34cdf7a0cf7fea468abd9bac065e9de586f5d39afcd5119d3e9a970bd217df76", size = 10202, upload-time = "2026-08-15T15:55:06.347Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/09/2d/d2474ce6b7e90dac6549b5eda6e7966ad3433df23da63e6fbee52ca24126/channels_webtransport-0.0.1-py3-none-any.whl", hash = "sha256:8cb828fcb65c691906bb00eff353e3d4eacda42c1f47515216d8adee709fbcff", size = 13925, upload-time = "2026-08-15T15:55:05.038Z" },
+]
+
+[[package]]
+name = "django"
+version = "5.2.17"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "asgiref" },
+    { name = "sqlparse" },
+    { name = "tzdata", marker = "sys_platform == 'win32'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d5/d8/43e9d000519adceb189620b6869ff88031e046df91c2e9da72f8f6918399/django-5.2.17.tar.gz", hash = "sha256:9d4d93be539a18ab80d058eb515900e10951e04c537c5a6b394fc49528d3251f", size = 10889740, upload-time = "2026-08-04T15:04:03.173Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/df/f8/ce120525ca78f12b07daf65786679c5d0b54a75285a8958d3ae55e39da35/django-5.2.17-py3-none-any.whl", hash = "sha256:f04fb3b36ee119e1af4fa1d397d5fd6cf12700f49321e84d4f4c642c5b1973db", size = 8315563, upload-time = "2026-08-04T15:03:59.1Z" },
+]
+
+[[package]]
+name = "pywebtransport"
+version = "0.20.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/e3/dc6f1549eaabb868b899975a36e777bd11834165c06d3a49a2a371b44fe5/pywebtransport-0.20.1.tar.gz", hash = "sha256:570fd1fa08f3cd0c67b4e56fd8ad5ba729d2edb6dbaecebd05184af762e18eea", size = 779868, upload-time = "2026-07-22T12:32:02.237Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6c/1c/69891e99750cdb6d8b56f2f98179af19208ab9a8564220da2aab8d8c3e4c/pywebtransport-0.20.1-cp312-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:74025f8709e2e4386d30e0f37ba0ca94679706939f2b51aecd20d9b503ebfc71", size = 4555208, upload-time = "2026-07-22T12:31:53.889Z" },
+    { url = "https://files.pythonhosted.org/packages/66/d6/14639f42f2e45708276a73809a7a5c08006b07496acd62f4ddabdf7913a6/pywebtransport-0.20.1-cp312-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:cfc16c73dc5c6c6222f3ecf56f887c97df1c4d936685e0b2456c57d3a0b01343", size = 2377277, upload-time = "2026-07-22T12:31:55.684Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/50/040d18e10dea4592ed652893d0dd464ea8d618c000e5422922fd75440eee/pywebtransport-0.20.1-cp312-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:e5a02ea74cea2e61e9864d18c21b5b608e0070021e513fe0c7bb860170ed2114", size = 2502750, upload-time = "2026-07-22T12:31:57.315Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/98/52248ca1851d78c6447766321423a37e5d9d2cd3f79b50c792e1160781ae/pywebtransport-0.20.1-cp312-abi3-win_amd64.whl", hash = "sha256:988882fde84554d01f6d98f417d4674150fc63e3c31f76dc2f2bfdd6aadc8df8", size = 2395594, upload-time = "2026-07-22T12:31:58.802Z" },
+    { url = "https://files.pythonhosted.org/packages/36/c7/3494da5de7bfaddc542d3dfeb4ea4962ad3e78c4cf503e8b70331d723b13/pywebtransport-0.20.1-cp312-abi3-win_arm64.whl", hash = "sha256:260a2d8254590b5dbb5d0bde8012118c499e5d72f108e8e63a39d82ef004db4c", size = 2285425, upload-time = "2026-07-22T12:32:00.845Z" },
+]
+
+[[package]]
+name = "react-webtransport-django-echo"
+version = "0.0.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "channels" },
+    { name = "channels-webtransport" },
+    { name = "django" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "channels", specifier = ">=4.2,<5" },
+    { name = "channels-webtransport", specifier = "==0.0.1" },
+    { name = "django", specifier = ">=5.1,<6" },
+]
+
+[[package]]
+name = "sqlparse"
+version = "0.6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5f/d3/3f06a1006f2261d1342aefb3c71eed02f5d4ca5bdbecd86ebc12ad38306e/sqlparse-0.6.0.tar.gz", hash = "sha256:113c35c75365ab9cc9c7231d68c6428fb11c085fc8e9eb1ad659b7ddbf6cd2b9", size = 178477, upload-time = "2026-08-13T19:16:06.396Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d9/50/f00935da0ec7cbf325f8dc4f772ae46fbc7b672dd62876e73f0a94adda57/sqlparse-0.6.0-py3-none-any.whl", hash = "sha256:b861c0288ce2fa56209a9a6412d2e066ac664b3873b89c26c9d8415e8e32996f", size = 50070, upload-time = "2026-08-13T19:16:04.062Z" },
+]
+
+[[package]]
+name = "tzdata"
+version = "2026.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/ff/5a28bdfd8c3ebec42564ac7d0e54ca3db65044a9314a97f9564fa7a1e926/tzdata-2026.3.tar.gz", hash = "sha256:4a1518b8993086a7982523e071643f3c0e5f213e75b21318e78bcabfff9d1415", size = 198674, upload-time = "2026-07-10T08:50:37.887Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e5/6d/b53b99a9f2766d095985947a5782f1702cabb129a34f7a802d7197af832f/tzdata-2026.3-py2.py3-none-any.whl", hash = "sha256:dc096730c87af6cab1b171c9d532be840741ff5d459015e7f6947bd7d7e54931", size = 348168, upload-time = "2026-07-10T08:50:36.46Z" },
+]
