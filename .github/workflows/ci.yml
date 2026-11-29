@@ -48,6 +48,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
+          retention-days: 3
           name: browser-e2e
           path: examples/browser/e2e-artifacts
           if-no-files-found: ignore
